@@ -1,0 +1,27 @@
+# 复制此文件为 .env 并填入你的配置
+
+# 主LLM配置（用于推理和任务处理）
+DEFAULT_LLM_API_KEY=your_api_key_here
+DEFAULT_LLM_BASE_URL=https://api.openai.com/v1
+DEFAULT_LLM_MODEL_NAME=gpt-4
+
+# 备用LLM配置（可选，当主LLM失败时使用）
+# 如果不配置，将使用主LLM作为备选
+# 建议配置一个更快但可能稍弱的模型作为备选（如gpt-3.5-turbo）
+FALLBACK_LLM_API_KEY=your_api_key_here
+FALLBACK_LLM_BASE_URL=https://api.openai.com/v1
+FALLBACK_LLM_MODEL_NAME=gpt-3.5-turbo
+
+# 多模态LLM配置（用于图片、音频、视频理解）
+MULTIMODAL_LLM_API_KEY=your_api_key_here
+MULTIMODAL_LLM_BASE_URL=https://api.openai.com/v1
+MULTIMODAL_LLM_MODEL_NAME=gpt-4o
+
+# 搜索API配置（用于网络搜索任务）
+# 推荐使用SerpAPI: https://serpapi.com/ （有免费额度100次/月）
+SERPAPI_API_KEY=your_serpapi_key_here
+
+# 备选: Google Custom Search API（需要单独申请）
+# SEARCH_API_KEY=your_google_search_api_key
+# SEARCH_ENGINE_ID=your_search_engine_id
+

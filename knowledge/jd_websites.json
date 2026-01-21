@@ -1,0 +1,145 @@
+{
+  "version": "1.0",
+  "update_date": "2025-11-05",
+  "description": "京东集团及子公司官方网站知识库，用于快速定位正确的官网URL",
+  
+  "companies": {
+    "京东集团": {
+      "keywords": ["京东", "JD.com", "京东集团"],
+      "main_site": "https://www.jd.com",
+      "about_us": "https://about.jd.com",
+      "memorabilia": "https://about.jd.com/memorabilia",
+      "investor_relations": "https://ir.jd.com/zh-hans",
+      "stock_quote": "https://ir.jd.com/zh-hans/stock-quote",
+      "investment_calculator": "https://ir.jd.com/zh-hans/investment-calculator",
+      "philanthropy": "https://gongyi.jd.com",
+      "description": "京东集团官网，包含公司介绍、大事记、投资者关系等"
+    },
+    
+    "京东金融": {
+      "keywords": ["京东金融", "JD Finance"],
+      "main_site": "https://jr.jd.com",
+      "description": "京东金融官网，提供金融产品服务"
+    },
+    
+    "京东科技": {
+      "keywords": ["京东科技", "JD Technology", "JDT"],
+      "main_site": "https://www.jdt.com.cn",
+      "description": "京东科技官网"
+    },
+    
+    "京东物流": {
+      "keywords": ["京东物流", "JD Logistics", "JDL"],
+      "main_site": "https://www.jdl.com",
+      "news": "https://www.jdl.com/news",
+      "about": "https://www.jdl.com/about",
+      "description": "京东物流官网，提供物流服务和新闻资讯"
+    },
+    
+    "京东零售": {
+      "keywords": ["京东零售", "JD Retail"],
+      "main_site": "https://www.jd.com",
+      "description": "京东零售业务，主站同京东集团"
+    },
+    
+    "京东健康": {
+      "keywords": ["京东健康", "JD Health"],
+      "main_site": "https://www.jdh.com",
+      "description": "京东健康官网，提供医疗健康服务"
+    },
+    
+    "京东云": {
+      "keywords": ["京东云", "JD Cloud"],
+      "main_site": "https://www.jdcloud.com",
+      "description": "京东云官网，提供云计算服务"
+    },
+
+    "京东零售云": {
+      "keywords": ["京东零售云", "JD Retail Cloud"],
+      "main_site": "https://www.jdx.com",
+      "description": "京东零售云官网，提供零售云服务"
+    },
+
+    "京东产发": {
+      "keywords": ["京东产发", "JD Property"],
+      "main_site": "https://www.jdp.com",
+      "description": "京东产发官网，提供产业地产服务"
+    },
+
+    "京东股票投资报价": {
+      "keywords": ["京东股票投资", "JD Stock Investment"],
+      "main_site": "https://ir.jd.com/zh-hans/stock-quotehttps://www.jdstock.com",
+      "investment_calculator": "https://ir.jd.com/zh-hans/investment-calculator",
+      "description": "京东股票投资官网，提供股票投资服务"
+    },
+
+    "京东公益": {
+      "keywords": ["京东公益", "JD Charity"],
+      "main_site": "https://gongyi.jd.com",
+      "description": "京东公益官网，提供公益服务"
+    },
+
+    "京东招聘": {
+      "keywords": ["京东招聘", "JD Recruitment"],
+      "main_site": "https://zhaopin.jd.com",
+      "description": "京东招聘官网，提供招聘服务"
+    }
+  },
+  
+  "product_pages": {
+    "pattern": "https://item.jd.com/{商品ID}.html",
+    "examples": [
+      "https://item.jd.com/7307091.html",
+      "https://item.jd.com/100004538398.html",
+      "https://item.jd.com/100022609938.html"
+    ],
+    "description": "京东商品详情页，商品ID为数字"
+  },
+  
+  "opensource": {
+    "github": "https://github.com/jd-opensource",
+    "projects": {
+      "OxyGent": {
+        "url": "https://github.com/jd-opensource/OxyGent",
+        "description": "多智能体框架",
+        "pypi": "https://pypi.org/project/oxygent"
+      },
+      "taro-ui": {
+        "url": "https://github.com/jd-opensource/taro-ui",
+        "description": "基于taro开发的多端UI组件库，由凹凸实验室开发"
+      },
+      "nutui": {
+        "url": "https://github.com/jd-opensource/nutui",
+        "description": "移动端Vue组件库"
+      }
+    },
+    "description": "京东开源项目集合"
+  },
+  
+  "social_media": {
+    "weibo": {
+      "name": "京东官方微博",
+      "url": "https://weibo.com/jdgw",
+      "description": "京东官方微博账号"
+    }
+  },
+  
+  "disambiguation_rules": {
+    "description": "区分相似名称的规则",
+    "rules": [
+      {
+        "entities": ["京东科技", "京东金融", "京东健康", "京东零售", "京东物流", "京东云"],
+        "rule": "这些是京东集团下的不同子公司/业务线，各自独立运营，官网不同",
+        "note": "不要混淆，每个都有自己的官网和业务范围"
+      }
+    ]
+  },
+  
+  "usage_tips": {
+    "tip_1": "当任务提到京东某个具体业务（如京东金融、京东科技），直接使用对应的main_site，不要搜索",
+    "tip_2": "商品详情页URL格式固定：https://item.jd.com/商品ID.html",
+    "tip_3": "如果不确定是哪个京东子公司，可以先访问京东集团官网 about.jd.com 了解各业务线",
+    "tip_4": "开源项目统一在 github.com/jd-opensource 下"
+  }
+}
+
